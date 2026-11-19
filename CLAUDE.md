@@ -525,6 +525,12 @@ rx-pagemarker extract "XRDD_4_2025.pdf" snippets.json "XRDD_body.html" \
 ## Related Projects
 - **rx-ind-epub-gen**: EPUB3 generator from InDesign HTML exports
 - Uses same quality standards and conventions
+- **rx-pagemarker-align** (`../rx-pagemarker-align`): prototype that places markers by
+  aligning the whole PDF word sequence with the whole HTML one, no snippets or page
+  options. v0.1.0 is word-exact on XRDD 4/2025 and on three two-column issues (XRID
+  Dec 2025 52/52). Candidate replacement for `extract` + `mark`; its `rx-pagealign
+  verify` also grades this tool's output. The visual editor here stays the
+  correction tool for both.
 
 ## Session Notes (2025-01-15) - XRDD 4/2025 Magazine
 

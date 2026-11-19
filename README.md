@@ -4,6 +4,8 @@
 > markers into HTML by matching text snippets, for content with no PDF geometry behind
 > it (magazines). Books converted from a print PDF get their markers from
 > `rx-pdf` instead, placed by page position rather than matching.
+> A snippet-free alternative that aligns the whole PDF and HTML text, two-column
+> issues included, is prototyped in `../rx-pagemarker-align` (`rx-pagealign`).
 > Full map: `rx-ind-epub-gen/docs/ECOSYSTEM.md`
 
 A Python tool to insert page number markers into HTML files for EPUB3 generation. Uses text snippets from a mapping file to accurately place page breaks that match the original PDF pagination.
