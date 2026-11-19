@@ -49,9 +49,9 @@ dev = [
 rx-pagemarker = "rx_pagemarker.cli:cli"
 
 [project.urls]
-Homepage = "https://github.com/ariskaratarakis/rx-pagemarker"
-Repository = "https://github.com/ariskaratarakis/rx-pagemarker"
-Issues = "https://github.com/ariskaratarakis/rx-pagemarker/issues"
+Homepage = "https://github.com/indvstry/rx-pagemarker"
+Repository = "https://github.com/indvstry/rx-pagemarker"
+Issues = "https://github.com/indvstry/rx-pagemarker/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
