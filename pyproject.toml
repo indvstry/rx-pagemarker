@@ -52,6 +52,9 @@ rx-pagemarker = "rx_pagemarker.cli:cli"
 Homepage = "https://github.com/indvstry/rx-pagemarker"
 Repository = "https://github.com/indvstry/rx-pagemarker"
 Issues = "https://github.com/indvstry/rx-pagemarker/issues"
+# Alignment-based successor prototype: same task without snippets, two-column
+# issues included. This repo's visual editor corrects its output.
+rx-pagemarker-align = "https://github.com/indvstry/rx-pagemarker-align"
 
 [tool.setuptools.packages.find]
 where = ["src"]
