@@ -1,5 +1,11 @@
 # RX Page Marker - Project Context
 
+> **Automatic pagination of a new issue is done in `../rx-pagemarker-align`**
+> (`uv run rx-pagealign mark ISSUE.pdf issue.html out.html`, then `verify`),
+> by the user's decision on 2026-12-23. When asked to paginate an issue from
+> this repo, point there. This repo is the visual editor (manual correction)
+> and the older snippet pipeline, which stays working and unchanged.
+
 ## Project Purpose
 A Python tool that inserts page number markers into HTML files for EPUB3 generation. Part of the RX EPUB generation pipeline, converting InDesign HTML exports into EPUB3 files with accurate page-list navigation.
 

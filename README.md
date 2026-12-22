@@ -8,6 +8,21 @@
 > issues included, is prototyped in `../rx-pagemarker-align` (`rx-pagealign`).
 > Full map: `rx-ind-epub-gen/docs/ECOSYSTEM.md`
 
+**To paginate a new magazine issue automatically, use
+[rx-pagemarker-align](../rx-pagemarker-align)**, not `extract` + `mark`:
+
+```bash
+cd ../rx-pagemarker-align
+uv run rx-pagealign mark   ISSUE.pdf issue-cleaned.html issue-cleaned-paginated.html
+uv run rx-pagealign verify ISSUE.pdf issue-cleaned-paginated.html
+```
+
+It needs no snippets or page options and places every marker on the
+seventeen test issues, two-column ones included. This repo stays the place
+for the **visual editor** (`tools/page-marker-editor.html`), which corrects
+the output of either tool by hand, and keeps the older snippet pipeline
+working as it was.
+
 A Python tool to insert page number markers into HTML files for EPUB3 generation. Uses text snippets from a mapping file to accurately place page breaks that match the original PDF pagination.
 
 ## Features
